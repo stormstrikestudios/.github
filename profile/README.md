@@ -23,7 +23,7 @@ A physics artillery game where every shot counts. Drag, aim, and watch crates sp
 - Five tanks, each with its own shot
 - 20 levels across two worlds, from Night City to the Frozen Pass
 
-**Coming to Android in 2027.**
+**Coming to Android in 2027**, iOS later.
 
 <a href="https://www.youtube.com/watch?v=IOCPbQyaS2M"><img src="https://stormstrikestudios.com/assets/og-image.jpg" alt="Watch the Iron Bomb trailer on YouTube" width="600"></a>
 
